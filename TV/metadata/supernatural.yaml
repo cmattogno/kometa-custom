@@ -1,0 +1,688 @@
+metadata:
+  78901: # TVDB id for Supernatural. Set by codonzero22 on MediUX. https://mediux.pro/sets/23911
+    seasons:
+      1:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/44af7f13-68aa-40ee-b10f-cb881273f79e
+          2:
+            url_poster: https://api.mediux.pro/assets/115ea4b2-1238-46ab-8cbb-60896fba5e86
+          3:
+            url_poster: https://api.mediux.pro/assets/e2806535-679b-458e-9f42-c1273a9f331c
+          4:
+            url_poster: https://api.mediux.pro/assets/03d9f1d0-2b64-45a1-b5ca-e6fa12c409bf
+          5:
+            url_poster: https://api.mediux.pro/assets/d9de2288-36b9-4a59-b532-e63dc9b2e3ee
+          6:
+            url_poster: https://api.mediux.pro/assets/96092238-f51d-473b-8113-ddef2917414b
+          7:
+            url_poster: https://api.mediux.pro/assets/0049e34a-cc3f-4af9-b7da-1cdab5695c6a
+          8:
+            url_poster: https://api.mediux.pro/assets/c075c3fb-ed40-4708-ad50-2fc8893e754c
+          9:
+            url_poster: https://api.mediux.pro/assets/135ecb80-3201-4de0-b291-f63081e61fa9
+          10:
+            url_poster: https://api.mediux.pro/assets/f139ba91-33bb-4c95-9c3f-0ada415db084
+          11:
+            url_poster: https://api.mediux.pro/assets/b93f3f1e-7cb8-4080-ad0d-b92df50b18e2
+          12:
+            url_poster: https://api.mediux.pro/assets/e9fecf72-7038-412d-92c9-3551a8735f7b
+          13:
+            url_poster: https://api.mediux.pro/assets/5d520400-21d8-44b3-bd51-886dd6a818b8
+          14:
+            url_poster: https://api.mediux.pro/assets/0002a76f-c608-4a47-a395-7d0e1fd865ae
+          15:
+            url_poster: https://api.mediux.pro/assets/302fdc47-8296-416f-ba86-73ca46c517ce
+          16:
+            url_poster: https://api.mediux.pro/assets/4b98f057-0d78-4a11-9e5e-8e62fe6105eb
+          17:
+            url_poster: https://api.mediux.pro/assets/adb273f8-81a6-47fc-acb9-6f70e3caa37e
+          18:
+            url_poster: https://api.mediux.pro/assets/f906f13d-8d86-4bb4-9c82-0c0f4144dbef
+          19:
+            url_poster: https://api.mediux.pro/assets/23c4d143-0fc7-4ba7-986e-5317e145dd06
+          20:
+            url_poster: https://api.mediux.pro/assets/c7e5d642-d940-40a7-93ae-32fa218b919e
+          21:
+            url_poster: https://api.mediux.pro/assets/a1e037af-a5c9-447b-85aa-50caa2b16529
+          22:
+            url_poster: https://api.mediux.pro/assets/c48eb864-bccf-42d7-a0df-2c151c9696ea
+      2:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/fe52b02d-8df0-4549-91aa-1db247702112
+          2:
+            url_poster: https://api.mediux.pro/assets/0871be5f-969a-492c-b23c-c9c8e7fd8c5f
+          3:
+            url_poster: https://api.mediux.pro/assets/87178648-542e-45e5-b31e-2688b84d081e
+          4:
+            url_poster: https://api.mediux.pro/assets/e3768cf7-d966-4629-abc0-1c5486cc0df0
+          5:
+            url_poster: https://api.mediux.pro/assets/f2e3e4f7-3f79-4515-905b-a8af46e88a70
+          6:
+            url_poster: https://api.mediux.pro/assets/b4f096d1-0ee1-4efe-a7aa-4b25727e414b
+          7:
+            url_poster: https://api.mediux.pro/assets/0724680a-ebf2-4bff-80d2-bbf78cf615fd
+          8:
+            url_poster: https://api.mediux.pro/assets/53864cee-8169-4058-bfb9-bc9b0e60e261
+          9:
+            url_poster: https://api.mediux.pro/assets/04b24575-ecbc-4361-b3e8-e70643c77adb
+          10:
+            url_poster: https://api.mediux.pro/assets/49fc10cb-5f0f-4d53-9303-6a84951d3485
+          11:
+            url_poster: https://api.mediux.pro/assets/0cfba2cf-15a4-4d95-92d2-84f52ce5ed59
+          12:
+            url_poster: https://api.mediux.pro/assets/4664a3c7-7bd1-4047-bb42-27124c6a110e
+          13:
+            url_poster: https://api.mediux.pro/assets/9e3c7303-6f64-41b9-84e5-83c854fca09b
+          14:
+            url_poster: https://api.mediux.pro/assets/87fed8f8-6632-459b-81ad-207baeae8dff
+          15:
+            url_poster: https://api.mediux.pro/assets/a0881b1d-0a86-4a7e-a72f-c92e33897020
+          16:
+            url_poster: https://api.mediux.pro/assets/812ece41-3019-4d93-a844-0b95877e8418
+          17:
+            url_poster: https://api.mediux.pro/assets/ad895c96-6cf8-4355-8eb9-e3e9cbd28a32
+          18:
+            url_poster: https://api.mediux.pro/assets/481f1af3-d707-4a30-8b52-234ccb9688d7
+          19:
+            url_poster: https://api.mediux.pro/assets/60f3ca29-ef46-41b3-a455-8cfbdfe3bb19
+          20:
+            url_poster: https://api.mediux.pro/assets/e5c1bb10-e0fb-4b81-bba4-527482d9010c
+          21:
+            url_poster: https://api.mediux.pro/assets/d4d1517f-c52c-4923-84f9-d71ebef50325
+          22:
+            url_poster: https://api.mediux.pro/assets/68f78ee5-ee00-422d-a77c-ec77ec047376
+      3:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/60e8fe63-ea37-46cb-bc54-38ae09b3754f
+          2:
+            url_poster: https://api.mediux.pro/assets/9db3305a-b578-420e-9084-44c1e70c0ef8
+          3:
+            url_poster: https://api.mediux.pro/assets/44b5d6c9-69bf-47a2-8338-7640c9db6074
+          4:
+            url_poster: https://api.mediux.pro/assets/e23a082b-94fe-49a8-9a45-a4ce1898e3c5
+          5:
+            url_poster: https://api.mediux.pro/assets/c79f97be-7dd6-46fe-a643-aa85df8cc9bf
+          6:
+            url_poster: https://api.mediux.pro/assets/1f971f74-e902-4239-87dd-4fdf972d3ccf
+          7:
+            url_poster: https://api.mediux.pro/assets/e5e1ef14-0b9e-47bd-bba1-fa922c56e16e
+          8:
+            url_poster: https://api.mediux.pro/assets/4a520684-133f-41fb-8ce8-6c33abfab765
+          9:
+            url_poster: https://api.mediux.pro/assets/8bc05f4c-5fba-4b79-a248-a673270446a6
+          10:
+            url_poster: https://api.mediux.pro/assets/0a229075-a8d4-447e-b0af-ae54ccde2e04
+          11:
+            url_poster: https://api.mediux.pro/assets/cabd88ec-4d4e-4807-9bb7-2575055ad786
+          12:
+            url_poster: https://api.mediux.pro/assets/432e343f-18cd-40d7-823f-77e36c4b098e
+          13:
+            url_poster: https://api.mediux.pro/assets/898f0589-4e16-4c71-9f96-405f7b7dace0
+          14:
+            url_poster: https://api.mediux.pro/assets/183ae895-c72c-4ee6-a286-d37df758e206
+          15:
+            url_poster: https://api.mediux.pro/assets/6618d2cc-95bc-4f0a-8ca0-d71db5636764
+          16:
+            url_poster: https://api.mediux.pro/assets/2bf1d091-7656-4bf7-af1f-72610fd27990
+      4:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/22bf27e4-760f-4ed5-b888-92d5b23e5db1
+          2:
+            url_poster: https://api.mediux.pro/assets/fcbcde64-12b4-4561-8592-3271a5c67649
+          3:
+            url_poster: https://api.mediux.pro/assets/5671eabc-8776-4864-8187-44efb72f75b1
+          4:
+            url_poster: https://api.mediux.pro/assets/8488c8cb-58bb-441d-8782-69457b75b890
+          5:
+            url_poster: https://api.mediux.pro/assets/8cb982f6-3f55-46a6-a71d-7e9687eabd5c
+          6:
+            url_poster: https://api.mediux.pro/assets/f224a629-a3f0-4560-a8cf-256dadfce5ee
+          7:
+            url_poster: https://api.mediux.pro/assets/e7a308bf-784f-49b1-8ea8-ae0589fde8ee
+          8:
+            url_poster: https://api.mediux.pro/assets/7be6365b-de10-4064-aa9c-5f79bdf1a9e4
+          9:
+            url_poster: https://api.mediux.pro/assets/2c3d9e59-dd29-46f9-8a7f-2c26c60e6a83
+          10:
+            url_poster: https://api.mediux.pro/assets/11cffdc2-5002-4717-a343-999c587684b7
+          11:
+            url_poster: https://api.mediux.pro/assets/eee8ff01-33ad-4b45-9b19-f0b1afb6859d
+          12:
+            url_poster: https://api.mediux.pro/assets/dec56474-13c0-4ee9-8bb1-047f507f643f
+          13:
+            url_poster: https://api.mediux.pro/assets/dec7bd46-11e6-41a0-a0f3-28023d7f95a8
+          14:
+            url_poster: https://api.mediux.pro/assets/0dbfee4e-f597-40cc-b226-b3bb5afec0e0
+          15:
+            url_poster: https://api.mediux.pro/assets/a0ec65ab-871f-4d84-82e1-6d325762e2e1
+          16:
+            url_poster: https://api.mediux.pro/assets/419858ab-7d37-4fef-9ce5-4b74340ffdad
+          17:
+            url_poster: https://api.mediux.pro/assets/fd9b2bd9-4218-4f19-8478-084ec54db7e3
+          18:
+            url_poster: https://api.mediux.pro/assets/5f4fde27-0b4b-4fef-98eb-61d8873fab45
+          19:
+            url_poster: https://api.mediux.pro/assets/3b8482de-ffb3-49a0-9e32-d896e7d78336
+          20:
+            url_poster: https://api.mediux.pro/assets/2652a4cd-54f5-4f1d-9a9f-754b9fe83eef
+          21:
+            url_poster: https://api.mediux.pro/assets/b607e4d1-29be-45f7-acec-d2c33c29f70a
+          22:
+            url_poster: https://api.mediux.pro/assets/47e9d0a1-408a-42d2-8a0b-c08afbdd2fda
+      5:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/deb543db-d996-4f43-bac3-02edd9f2d353
+          2:
+            url_poster: https://api.mediux.pro/assets/98274b18-670e-4de0-b01f-f5949ae9c0c4
+          3:
+            url_poster: https://api.mediux.pro/assets/a9c2eb70-cd0c-45d6-a285-345a463555d2
+          4:
+            url_poster: https://api.mediux.pro/assets/5922b000-73c7-47d9-b0a4-907eada26ede
+          5:
+            url_poster: https://api.mediux.pro/assets/2729f476-2587-4c2c-9485-4c40fb27f69f
+          6:
+            url_poster: https://api.mediux.pro/assets/fd6cbe95-fb51-425e-ac24-8c4ebc77055c
+          7:
+            url_poster: https://api.mediux.pro/assets/ef7426f1-ef35-4577-b67e-f6c3bc18687e
+          8:
+            url_poster: https://api.mediux.pro/assets/398eaa1c-c216-4066-b364-2f83277ca757
+          9:
+            url_poster: https://api.mediux.pro/assets/48da5e22-e64f-46d2-8815-11c29d915c64
+          10:
+            url_poster: https://api.mediux.pro/assets/7fe286d3-a851-4311-a958-138e5f0d25c0
+          11:
+            url_poster: https://api.mediux.pro/assets/37491e97-2e92-4257-bbbe-0c8d4d83c864
+          12:
+            url_poster: https://api.mediux.pro/assets/346848bd-75f6-4a3c-a133-7edf0c90280a
+          13:
+            url_poster: https://api.mediux.pro/assets/aab49996-a696-4b6c-9a28-45057190f92e
+          14:
+            url_poster: https://api.mediux.pro/assets/1256a68a-cb5b-4bbf-a858-4f8a2e4a9ea6
+          15:
+            url_poster: https://api.mediux.pro/assets/6d1746ec-b783-49e2-801c-141aea90f35b
+          16:
+            url_poster: https://api.mediux.pro/assets/aa8e6797-59bc-45db-9fe0-01825b708d81
+          17:
+            url_poster: https://api.mediux.pro/assets/319b8491-fd68-447e-82da-0cb8df138978
+          18:
+            url_poster: https://api.mediux.pro/assets/71e1ba61-e419-4943-896f-68802b20e695
+          19:
+            url_poster: https://api.mediux.pro/assets/af48a00a-9191-432e-ba3a-82ec3c369d0c
+          20:
+            url_poster: https://api.mediux.pro/assets/78fb3a2e-1537-4073-ad48-2a4e730b5c9b
+          21:
+            url_poster: https://api.mediux.pro/assets/1ad50219-0568-4a15-b8e8-d4b326780226
+          22:
+            url_poster: https://api.mediux.pro/assets/b5208513-4752-453f-9cf7-d7e7d88a85fe
+      6:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/83fb1119-0aaf-4162-9db3-d33ec2e703af
+          2:
+            url_poster: https://api.mediux.pro/assets/5ab83702-4808-433e-b980-340f9a397196
+          3:
+            url_poster: https://api.mediux.pro/assets/6caacf5f-256d-491e-b3be-e7313fadcf8e
+          4:
+            url_poster: https://api.mediux.pro/assets/9f8a52bf-de9b-4696-b40a-d346304d46f3
+          5:
+            url_poster: https://api.mediux.pro/assets/62180ecb-3030-493e-8971-9f64bbf2aec6
+          6:
+            url_poster: https://api.mediux.pro/assets/362c6cca-ca83-49d0-b7f9-285fcd8603bb
+          7:
+            url_poster: https://api.mediux.pro/assets/6a083924-be45-42e5-8df6-7a715e6f12e9
+          8:
+            url_poster: https://api.mediux.pro/assets/cae96efe-f70f-4453-8e12-9ea02c362d88
+          9:
+            url_poster: https://api.mediux.pro/assets/88ddfc72-df1c-427d-a6ee-4c6dfe94fce8
+          10:
+            url_poster: https://api.mediux.pro/assets/9e671546-7857-4ffa-9c69-eb8352b663d7
+          11:
+            url_poster: https://api.mediux.pro/assets/4efdb310-d439-4204-8143-d2c1acaabb27
+          12:
+            url_poster: https://api.mediux.pro/assets/2356d8ea-174a-4ace-8fb4-e0aea5835ff0
+          13:
+            url_poster: https://api.mediux.pro/assets/857b4975-6acb-44a5-bde1-5ba61d35d9d9
+          14:
+            url_poster: https://api.mediux.pro/assets/0a4926d7-143c-4ab3-bc05-554847e5561b
+          15:
+            url_poster: https://api.mediux.pro/assets/242ca4a5-4c72-4d4b-b5c4-60206f1d9563
+          16:
+            url_poster: https://api.mediux.pro/assets/4a6fbaaa-81f2-4515-8be8-7cfbd166b6f0
+          17:
+            url_poster: https://api.mediux.pro/assets/b4436204-cbbe-4a41-9da3-b19509c4ac8b
+          18:
+            url_poster: https://api.mediux.pro/assets/918a8f54-d004-4f76-89cc-69567d40e4c7
+          19:
+            url_poster: https://api.mediux.pro/assets/85432a6b-0bec-4942-ae54-a87e952e2b41
+          20:
+            url_poster: https://api.mediux.pro/assets/c30f5c59-d64b-43b4-92f6-b23ab8114670
+          21:
+            url_poster: https://api.mediux.pro/assets/c03ef2d8-faa8-4bec-aa03-9a2a823ed4e5
+          22:
+            url_poster: https://api.mediux.pro/assets/ec1060cd-07ff-468c-914a-63edac25b5af
+      7:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/0021e9d3-8f0d-4344-a2a8-a8a237ae22c9
+          2:
+            url_poster: https://api.mediux.pro/assets/793f742a-1a84-427a-ab9a-40f1787b55ff
+          3:
+            url_poster: https://api.mediux.pro/assets/9ce5b8a4-1f0d-4efc-ba61-1b1da02563de
+          4:
+            url_poster: https://api.mediux.pro/assets/24841d94-8b80-4864-905b-a390332a0c51
+          5:
+            url_poster: https://api.mediux.pro/assets/8867c914-0062-4ada-82af-4bc2c5806cb4
+          6:
+            url_poster: https://api.mediux.pro/assets/40d33d0a-9594-45ae-8b70-ff47d1152d41
+          7:
+            url_poster: https://api.mediux.pro/assets/a16c377e-70c9-44a6-92c8-1484fbb8276d
+          8:
+            url_poster: https://api.mediux.pro/assets/ae626549-effd-4c6b-b615-199b4fe93034
+          9:
+            url_poster: https://api.mediux.pro/assets/8cef3662-eecd-4537-9b9f-88cb0006c28b
+          10:
+            url_poster: https://api.mediux.pro/assets/4f8da38f-f327-418d-8761-e6400cbd8340
+          11:
+            url_poster: https://api.mediux.pro/assets/671a5776-0606-4407-ab09-625709a16355
+          12:
+            url_poster: https://api.mediux.pro/assets/19d0716b-260b-4116-ba48-fc13a3a1bf72
+          13:
+            url_poster: https://api.mediux.pro/assets/90431ec5-2903-45eb-962d-8c634b41e542
+          14:
+            url_poster: https://api.mediux.pro/assets/743c1d24-75f8-4671-ba00-b9d2b8149d5b
+          15:
+            url_poster: https://api.mediux.pro/assets/f6c26693-0913-4a1f-b4f3-6ecf602d280b
+          16:
+            url_poster: https://api.mediux.pro/assets/8ed7e957-78a5-4a05-8f80-3b0964d5ac3d
+          17:
+            url_poster: https://api.mediux.pro/assets/434da9f3-f0c2-4e96-96a4-a74752e9b1ff
+          18:
+            url_poster: https://api.mediux.pro/assets/69ad6a0e-b438-4618-b53f-06f08353ff1a
+          19:
+            url_poster: https://api.mediux.pro/assets/81957689-9e95-4a05-9393-2e22d94926cf
+          20:
+            url_poster: https://api.mediux.pro/assets/e295a806-1e87-4213-b52a-ce56cd6a4893
+          21:
+            url_poster: https://api.mediux.pro/assets/fc64cb68-30d7-4a67-97e7-f1d31d059bce
+          22:
+            url_poster: https://api.mediux.pro/assets/9c8acca3-abc6-4526-8ced-79cede88a463
+          23:
+            url_poster: https://api.mediux.pro/assets/da43d724-46b0-4fad-ad68-89aa945a06b4
+      8:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/77e597b6-f52b-49aa-a778-00a3cb66b01a
+          2:
+            url_poster: https://api.mediux.pro/assets/d3855534-529a-43c3-99d3-7e16543b259f
+          3:
+            url_poster: https://api.mediux.pro/assets/d88234fa-a159-475c-8825-f31ec8281cb6
+          4:
+            url_poster: https://api.mediux.pro/assets/d6f3734d-aa39-4d30-b06b-9a013da55457
+          5:
+            url_poster: https://api.mediux.pro/assets/c483ee5b-851d-4741-ace5-f91c99f97fa1
+          6:
+            url_poster: https://api.mediux.pro/assets/ebce14c7-de0f-4dd8-afcc-70cb5b1e81be
+          7:
+            url_poster: https://api.mediux.pro/assets/fa28b965-fe3e-4918-8db0-5f0557553449
+          8:
+            url_poster: https://api.mediux.pro/assets/addc9bbc-fb19-4718-bd24-f13cd6c7e939
+          9:
+            url_poster: https://api.mediux.pro/assets/08ae4b8b-2ad1-4d2e-a59b-fd324e042991
+          10:
+            url_poster: https://api.mediux.pro/assets/65afa941-7860-40df-8c0a-ba2fd1c4b953
+          11:
+            url_poster: https://api.mediux.pro/assets/2e1cb623-2969-4360-9e28-6d24fcab69c2
+          12:
+            url_poster: https://api.mediux.pro/assets/3e772071-c4f3-4563-9590-e1a294d91d77
+          13:
+            url_poster: https://api.mediux.pro/assets/0f59550d-6b46-4436-9955-0ca1c2955881
+          14:
+            url_poster: https://api.mediux.pro/assets/f13e9f50-f82c-411d-ad2c-79e55fb724b2
+          15:
+            url_poster: https://api.mediux.pro/assets/ce781694-1891-49e4-9e39-ec5cbd473ca8
+          16:
+            url_poster: https://api.mediux.pro/assets/c81524a7-dbe9-498b-a7a8-8ac9b21dee9e
+          17:
+            url_poster: https://api.mediux.pro/assets/04e4fcc2-0f29-43a8-b6fe-61db98694e7b
+          18:
+            url_poster: https://api.mediux.pro/assets/b71907da-36d8-4390-bd16-d821ab9b8452
+          19:
+            url_poster: https://api.mediux.pro/assets/afa77d90-ea64-495a-893f-bb536dcbc5af
+          20:
+            url_poster: https://api.mediux.pro/assets/f695da73-956d-4778-ac42-8d670b510e1c
+          21:
+            url_poster: https://api.mediux.pro/assets/1436f677-cbff-41a2-8067-501a2e2e9ca0
+          22:
+            url_poster: https://api.mediux.pro/assets/76e46968-9c82-4bb2-9d01-7c1de15f322a
+          23:
+            url_poster: https://api.mediux.pro/assets/c9278a20-40a7-47e9-9f71-7e9e1b19fd46
+      9:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/126db33a-dd41-475f-89df-b1863196994f
+          2:
+            url_poster: https://api.mediux.pro/assets/d795d41a-dde7-4746-968b-76812b4a4b16
+          3:
+            url_poster: https://api.mediux.pro/assets/ac3988ed-4b08-4526-96cc-5da37ff48277
+          4:
+            url_poster: https://api.mediux.pro/assets/d00f84bf-1ad7-4960-b831-b807b86e51bb
+          5:
+            url_poster: https://api.mediux.pro/assets/e4521f91-d914-4fc0-9873-194874b9e8f6
+          6:
+            url_poster: https://api.mediux.pro/assets/679f57d0-08c1-455f-9a71-d083910c7e6c
+          7:
+            url_poster: https://api.mediux.pro/assets/fb6c61ff-9cfe-4eae-816c-f77341d9c8fc
+          8:
+            url_poster: https://api.mediux.pro/assets/312c6996-fecd-4545-a33b-081c66b84e61
+          9:
+            url_poster: https://api.mediux.pro/assets/b39abcbb-b168-4894-b990-b62af567d219
+          10:
+            url_poster: https://api.mediux.pro/assets/165c1a7f-2fdd-4db8-9c4a-0ff96562746c
+          11:
+            url_poster: https://api.mediux.pro/assets/3f51fd53-097e-4358-a99e-40b5d0d6b666
+          12:
+            url_poster: https://api.mediux.pro/assets/ff366645-a70a-4c9d-9c64-0b2d11e87404
+          13:
+            url_poster: https://api.mediux.pro/assets/d5794441-edfd-4f65-bc86-43524277556c
+          14:
+            url_poster: https://api.mediux.pro/assets/20228e13-04e3-4f91-8b74-5088fb77c27f
+          15:
+            url_poster: https://api.mediux.pro/assets/19f61106-f2d5-4517-8f8e-b296bd29f620
+          16:
+            url_poster: https://api.mediux.pro/assets/87ecea69-4183-4cca-97d2-d42a6a0fc211
+          17:
+            url_poster: https://api.mediux.pro/assets/32bc80e5-270b-4905-9b44-0ae6ede945a1
+          18:
+            url_poster: https://api.mediux.pro/assets/40c4e952-461a-423b-b177-690cb0ff974f
+          19:
+            url_poster: https://api.mediux.pro/assets/6c10d147-866e-4d11-a30a-e0444ac3f93d
+          20:
+            url_poster: https://api.mediux.pro/assets/289c2782-8c3a-4152-8e63-f9c0196b05d2
+          21:
+            url_poster: https://api.mediux.pro/assets/2e6ad137-f312-42fc-9e3e-3b39a34f5399
+          22:
+            url_poster: https://api.mediux.pro/assets/8625144d-9c76-4ddd-935d-2952e1dc5d04
+          23:
+            url_poster: https://api.mediux.pro/assets/ecd22c0f-7169-4e78-9085-8256e778f49f
+      10:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/c3fbbeb4-1a33-4832-8977-5940034b8653
+          2:
+            url_poster: https://api.mediux.pro/assets/7089d7c7-e7e3-4487-8af5-c47020e892af
+          3:
+            url_poster: https://api.mediux.pro/assets/2730a3a5-a986-488a-8c88-124ef689f5b6
+          4:
+            url_poster: https://api.mediux.pro/assets/49dc306c-be7e-4d51-8d27-0fde0c3caf56
+          5:
+            url_poster: https://api.mediux.pro/assets/a71fb30e-7563-4529-92d5-d6f4d3d188b2
+          6:
+            url_poster: https://api.mediux.pro/assets/7ab3446b-25d8-439e-8eb3-83dff8c75434
+          7:
+            url_poster: https://api.mediux.pro/assets/7a03396b-6c5e-4684-aff7-2204ae99a576
+          8:
+            url_poster: https://api.mediux.pro/assets/56b73705-14eb-4552-b6b8-53458f34926f
+          9:
+            url_poster: https://api.mediux.pro/assets/3987254e-e3c4-4d59-80cf-867097cb3444
+          10:
+            url_poster: https://api.mediux.pro/assets/9acf9e41-2a27-49a1-8c89-0e86463bd1bf
+          11:
+            url_poster: https://api.mediux.pro/assets/7f0002b6-c8f7-4e7c-984c-944fa64278cc
+          12:
+            url_poster: https://api.mediux.pro/assets/20979e36-8ddd-4a14-bc9c-6d6996f0bce1
+          13:
+            url_poster: https://api.mediux.pro/assets/8ee936d5-f948-4b5a-9a9d-102c31be75c0
+          14:
+            url_poster: https://api.mediux.pro/assets/8a4a9ef6-3d33-4739-b839-ae7cdb405084
+          15:
+            url_poster: https://api.mediux.pro/assets/23089561-156c-4d3c-9e32-8cb9a5282755
+          16:
+            url_poster: https://api.mediux.pro/assets/1dfecfd4-5a28-4f9e-a568-b074ad341c22
+          17:
+            url_poster: https://api.mediux.pro/assets/f2f6b0c0-5009-4818-b372-babbba4e7a94
+          18:
+            url_poster: https://api.mediux.pro/assets/ac3212b2-a793-494b-a435-86cb04c8f8cf
+          19:
+            url_poster: https://api.mediux.pro/assets/b192cf0e-5c64-46ed-ada6-1d6d7c4f511b
+          20:
+            url_poster: https://api.mediux.pro/assets/76da85ae-d4c8-4979-a647-66c0b1a9b6a3
+          21:
+            url_poster: https://api.mediux.pro/assets/cfed8eef-c6b7-43ee-8644-71be0ceb05f8
+          22:
+            url_poster: https://api.mediux.pro/assets/db8355bb-f9e7-4118-8db6-552eb9e89fca
+          23:
+            url_poster: https://api.mediux.pro/assets/d9f42a39-890f-4bab-9443-1dba019b5214
+      11:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/9931dd37-90a3-4083-8806-d85e30905456
+          2:
+            url_poster: https://api.mediux.pro/assets/8a0b322e-47c6-4c66-b11a-ce7f37d21e8c
+          3:
+            url_poster: https://api.mediux.pro/assets/c5a0044e-0052-4936-a079-cc448e666315
+          4:
+            url_poster: https://api.mediux.pro/assets/8a29a731-81f2-49b6-ac8f-9d25cf8b0f8d
+          5:
+            url_poster: https://api.mediux.pro/assets/3da3b7cf-a399-4596-8842-19dd49b8ac6a
+          6:
+            url_poster: https://api.mediux.pro/assets/df178653-63d2-4897-bcc7-74eb83ccdba5
+          7:
+            url_poster: https://api.mediux.pro/assets/f725131b-8c5e-4d49-a8cc-26f614ee8a4f
+          8:
+            url_poster: https://api.mediux.pro/assets/24f526b0-7849-4eaf-a266-c030c672a6b6
+          9:
+            url_poster: https://api.mediux.pro/assets/670e5b87-6015-4a37-929a-080bc3bf3291
+          10:
+            url_poster: https://api.mediux.pro/assets/b934fd45-9f80-47e7-b93b-b395a78afd2b
+          11:
+            url_poster: https://api.mediux.pro/assets/07bbd69a-9388-41e9-a25b-0f7acc10b53a
+          12:
+            url_poster: https://api.mediux.pro/assets/3cb2b5a9-006d-43e6-b22c-3eb96f89fc73
+          13:
+            url_poster: https://api.mediux.pro/assets/ec434b06-3a75-40a9-abce-3ffc4be150ad
+          14:
+            url_poster: https://api.mediux.pro/assets/c3c709ed-ef00-4f01-861b-3d8b23e96ff2
+          15:
+            url_poster: https://api.mediux.pro/assets/9eecf725-088f-4573-a67c-da60ecc3a467
+          16:
+            url_poster: https://api.mediux.pro/assets/28eee944-5846-428b-9f17-e4f71aa0f729
+          17:
+            url_poster: https://api.mediux.pro/assets/a641a531-d893-4f52-a7c4-e5bc0da4ca40
+          18:
+            url_poster: https://api.mediux.pro/assets/fe8a0fde-850b-4a12-9e75-af877259be8a
+          19:
+            url_poster: https://api.mediux.pro/assets/c07d01b1-4d19-44bc-8372-e56b7ac07f61
+          20:
+            url_poster: https://api.mediux.pro/assets/53dfd9c5-5289-4a4a-a582-9bcef97d1753
+          21:
+            url_poster: https://api.mediux.pro/assets/3bc1a62b-7e32-473f-9a49-b573b5703bc5
+          22:
+            url_poster: https://api.mediux.pro/assets/364ee1fe-4422-4e50-b5df-a5d7ac4671a6
+          23:
+            url_poster: https://api.mediux.pro/assets/6189f3ee-e81e-4267-a048-2f471f3cc867
+      12:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/34f79550-ff37-4c3e-b7e3-75ad967d2e2f
+          2:
+            url_poster: https://api.mediux.pro/assets/ae054b85-5e9b-4477-95b1-bc90698cae92
+          3:
+            url_poster: https://api.mediux.pro/assets/8044a3a3-c5ca-4a6c-95e5-0a54ebf13172
+          4:
+            url_poster: https://api.mediux.pro/assets/265bcd51-7a84-4713-86ce-b65e4e408093
+          5:
+            url_poster: https://api.mediux.pro/assets/a03f4966-aee0-4c52-8bba-79d621299f3c
+          6:
+            url_poster: https://api.mediux.pro/assets/06f943bb-bd02-4044-86c6-ff0a2f947ca9
+          7:
+            url_poster: https://api.mediux.pro/assets/a218c92a-f8c4-4e63-a136-fd5096b13b7b
+          8:
+            url_poster: https://api.mediux.pro/assets/419918fb-4257-41fc-8617-57dd850fbf33
+          9:
+            url_poster: https://api.mediux.pro/assets/fba4716d-4feb-41fb-a448-012a218a1923
+          10:
+            url_poster: https://api.mediux.pro/assets/ef3cfe4f-ef5c-4e79-a72c-c0568171ca7b
+          11:
+            url_poster: https://api.mediux.pro/assets/d2a2acd8-3ce2-4244-a027-429c1edef800
+          12:
+            url_poster: https://api.mediux.pro/assets/f2b34d9c-99c1-41d7-8746-51fb4d596467
+          13:
+            url_poster: https://api.mediux.pro/assets/70e51864-96bd-4d38-9310-25a48a18a52f
+          14:
+            url_poster: https://api.mediux.pro/assets/3d18bf5a-e4b2-4689-8751-77f2e4db81d7
+          15:
+            url_poster: https://api.mediux.pro/assets/36e1f150-0124-41a5-b095-98ee5b4fceb4
+          16:
+            url_poster: https://api.mediux.pro/assets/ee6b241f-c1c8-4104-9b17-34489fb2d859
+          17:
+            url_poster: https://api.mediux.pro/assets/d534584a-fac3-4402-a554-ba8b723b5905
+          18:
+            url_poster: https://api.mediux.pro/assets/c66b5f81-0fe2-4946-80dd-a75ef097a12a
+          19:
+            url_poster: https://api.mediux.pro/assets/59f4474d-d4f4-4129-9c11-dcc359d4a23d
+          20:
+            url_poster: https://api.mediux.pro/assets/f5a0883b-0a2b-4fec-aed1-dd49b0238a8b
+          21:
+            url_poster: https://api.mediux.pro/assets/e7fc1e16-f898-4410-b901-455d3db5d284
+          22:
+            url_poster: https://api.mediux.pro/assets/d121a714-44e9-4c91-85a1-aca251558978
+          23:
+            url_poster: https://api.mediux.pro/assets/5cd3b210-9fbc-4c86-993c-4e45226591cd
+      13:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/684e64d7-c779-4e8e-bc1d-4342378e5ca3
+          2:
+            url_poster: https://api.mediux.pro/assets/39883e4d-9a92-42cd-ba36-0e53db2230fb
+          3:
+            url_poster: https://api.mediux.pro/assets/873fee13-1101-4da5-b468-cf9f150b556e
+          4:
+            url_poster: https://api.mediux.pro/assets/bc526fa3-c54b-4693-851f-7dfcaafd6e75
+          5:
+            url_poster: https://api.mediux.pro/assets/9d0adc71-19f2-4969-8cfc-07d9f4ad0bc4
+          6:
+            url_poster: https://api.mediux.pro/assets/5080e10f-bf92-4077-bd26-0fd994eb7e07
+          7:
+            url_poster: https://api.mediux.pro/assets/91fcee82-4224-478f-971f-2b20fa785f40
+          8:
+            url_poster: https://api.mediux.pro/assets/46a472a4-8cf6-4e63-93c8-6a38d220a2de
+          9:
+            url_poster: https://api.mediux.pro/assets/356235e6-85aa-43d0-a911-ffa530117919
+          10:
+            url_poster: https://api.mediux.pro/assets/5bbc4d19-be86-4b09-be70-5b9993e47659
+          11:
+            url_poster: https://api.mediux.pro/assets/14443225-f952-4d9b-90a1-27ee1515f297
+          12:
+            url_poster: https://api.mediux.pro/assets/ab6c719a-c94d-4512-9f9f-5fe0f2635861
+          13:
+            url_poster: https://api.mediux.pro/assets/c865a657-20a2-4cc7-baf5-087721f43e09
+          14:
+            url_poster: https://api.mediux.pro/assets/05595226-9bd7-460b-b665-b380ab44617c
+          15:
+            url_poster: https://api.mediux.pro/assets/c39c6655-6810-4c2e-b760-e134cd757427
+          16:
+            url_poster: https://api.mediux.pro/assets/caa6f122-00b5-477e-84cb-80258749678c
+          17:
+            url_poster: https://api.mediux.pro/assets/4e325c66-c079-42b4-a707-02a144a9c81e
+          18:
+            url_poster: https://api.mediux.pro/assets/8646f3e3-dbd6-4530-b9d0-a5774917b582
+          19:
+            url_poster: https://api.mediux.pro/assets/575ad4e4-c445-4581-a46d-db86777ddf9d
+          20:
+            url_poster: https://api.mediux.pro/assets/1ac1b551-8b5e-4a6f-bf05-74257e63f4fc
+          21:
+            url_poster: https://api.mediux.pro/assets/3b65869a-33d6-4954-b52e-d39113606abd
+          22:
+            url_poster: https://api.mediux.pro/assets/c8c6c704-33f9-4a96-8d18-9c050a034720
+          23:
+            url_poster: https://api.mediux.pro/assets/b14f3f1f-c5c7-4d6b-bb46-1eb98d504003
+      14:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/cd609d7a-0dd8-459e-8bd9-b37b399056c9
+          2:
+            url_poster: https://api.mediux.pro/assets/8b9ace89-dfe4-4c1b-a224-397570681c9c
+          3:
+            url_poster: https://api.mediux.pro/assets/8f482405-46d3-4caa-8066-e7ccc83ce6aa
+          4:
+            url_poster: https://api.mediux.pro/assets/75e8443b-03b5-4d87-86fc-fe8f84744389
+          5:
+            url_poster: https://api.mediux.pro/assets/eeba5a0f-0ee9-476f-88c4-f47545804495
+          6:
+            url_poster: https://api.mediux.pro/assets/06f8452b-473e-4196-8e74-440ce6a3609a
+          7:
+            url_poster: https://api.mediux.pro/assets/109ca869-f3b6-41dc-acc6-939eab109adf
+          8:
+            url_poster: https://api.mediux.pro/assets/cfa8674b-58c6-4c80-b160-220e467758a2
+          9:
+            url_poster: https://api.mediux.pro/assets/7fd86b08-4355-4e45-b3c1-4ec7b0fc9979
+          10:
+            url_poster: https://api.mediux.pro/assets/6701030e-7d7d-4dd0-abdd-b02445923192
+          11:
+            url_poster: https://api.mediux.pro/assets/e9bd3205-1a1f-4ca3-947c-41c5a9b4fd38
+          12:
+            url_poster: https://api.mediux.pro/assets/80bd6a15-c0db-4e17-af16-afa6fbd9a04f
+          13:
+            url_poster: https://api.mediux.pro/assets/df72bfdf-8e67-4f37-9fab-0ed6b9243581
+          14:
+            url_poster: https://api.mediux.pro/assets/9a67e12d-417d-4718-8c45-ed4f4f1f8d20
+          15:
+            url_poster: https://api.mediux.pro/assets/67368e52-c17f-46d3-8c9a-9b1611138f92
+          16:
+            url_poster: https://api.mediux.pro/assets/52e9f838-e590-4f31-8012-02765f2f8254
+          17:
+            url_poster: https://api.mediux.pro/assets/5a24f9eb-68ca-48be-8c8d-c424e31c12d1
+          18:
+            url_poster: https://api.mediux.pro/assets/304f91f7-4fa4-40f1-9fd2-a371ebd26f48
+          19:
+            url_poster: https://api.mediux.pro/assets/a1036fea-c500-45c8-9081-bea59cefa1f4
+          20:
+            url_poster: https://api.mediux.pro/assets/e5ca01a8-8c2e-4d75-8889-5a316fe23c4d
+      15:
+        episodes:
+          1:
+            url_poster: https://api.mediux.pro/assets/8261f438-6cf8-4eda-a023-f4978f5090a8
+          2:
+            url_poster: https://api.mediux.pro/assets/1c6c4d0b-851e-45f4-aca9-3d4276c24a80
+          3:
+            url_poster: https://api.mediux.pro/assets/f2603009-9348-4c89-aa06-fb10d21f39a9
+          4:
+            url_poster: https://api.mediux.pro/assets/dd59d195-5863-428d-9d6e-a6043bffb095
+          5:
+            url_poster: https://api.mediux.pro/assets/b8f797a9-2706-4a0b-96d0-40bc7450d6e2
+          6:
+            url_poster: https://api.mediux.pro/assets/ef8a9148-2ca2-432d-813b-89ab5c4b4d84
+          7:
+            url_poster: https://api.mediux.pro/assets/366e2ee3-b6ed-4853-913a-f8f125d6e83f
+          8:
+            url_poster: https://api.mediux.pro/assets/007ba43f-8936-4099-9cc3-f64e569fd75d
+          9:
+            url_poster: https://api.mediux.pro/assets/9b622c74-f9eb-4c88-b65d-c915936b3ade
+          10:
+            url_poster: https://api.mediux.pro/assets/0c1d4d5d-e086-48a3-8b6c-de8f9158715d
+          11:
+            url_poster: https://api.mediux.pro/assets/921bc82c-660f-4e99-b510-17f097c250fa
+          12:
+            url_poster: https://api.mediux.pro/assets/85b236a1-c356-4f11-b062-bab93ad555e2
+          13:
+            url_poster: https://api.mediux.pro/assets/020602ff-9bfe-40d0-b4df-3ad08fd97678
+          14:
+            url_poster: https://api.mediux.pro/assets/e70de475-ea94-4418-b38f-dc059b937dd5
+          15:
+            url_poster: https://api.mediux.pro/assets/c462d3e2-f597-4e6b-88c8-b9674d39a245
+          16:
+            url_poster: https://api.mediux.pro/assets/48ff232c-2ab4-4c5e-b8d6-0259eb21cfd2
+          17:
+            url_poster: https://api.mediux.pro/assets/21d555bf-a2e7-475d-abd0-cb2935e3846d
+          18:
+            url_poster: https://api.mediux.pro/assets/01b3deb2-975c-4804-aaff-5a71a42165ef
+          19:
+            url_poster: https://api.mediux.pro/assets/a53f6acd-38b7-4b1f-936a-de56cb81cc34
+          20:
+            url_poster: https://api.mediux.pro/assets/e8ae3c68-b449-4160-949c-1eedf6eb5926
+
