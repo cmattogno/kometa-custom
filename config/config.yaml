@@ -41,6 +41,12 @@ tautulli:
   url: http://tautulli:8181
   apikey: <<MYTAUTULLIKEY>>
 #-------------------------------------#
+#                         Seerr
+#-------------------------------------#
+seerr:
+  url: http://seerr:5055
+  apikey: <<MYSEERRKEY>>
+#-------------------------------------#
 #                         GitHub
 #-------------------------------------#
 github:
