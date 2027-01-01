@@ -3,6 +3,9 @@
 ## Show Kometa last run, Warning Summary to end of log
 `awk '/Warning Summary/ { found=1 } found { print }' /share/DOCKER/Kometa/KNG/config/logs/meta.log`
 
+
+docker exec -w / Kometa /.venv/bin/python3 /kometa.py --config /config/config.yml --run
+
 ## Collections only on TV Shows
 `docker exec Kometa python /app/kometa/kometa.py --config /config/config.yml --run --collections-only --library "TV Shows"`
 
