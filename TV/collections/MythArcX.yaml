@@ -139,7 +139,7 @@ collections:
             - "The Blessing Way"
             - "Paper Clip"
     sort_title: "!050_!X-Files Vol 1"
-    summary: "Volume 1 – Abduction."
+    summary: "Volume 1 - Abduction."
 
   "X Files  - Black Oil":
     builder_level: episode
@@ -167,7 +167,7 @@ collections:
             - "Patient X"
             - "The Red and the Black"
     sort_title: "!050_!X-Files Vol 2"
-    summary: "Volume 2 – Black Oil"
+    summary: "Volume 2 - Black Oil"
 
   "X Files - Colonization":
     builder_level: episode
@@ -195,7 +195,7 @@ collections:
             - "Patient X"
             - "The Red and the Black"
     sort_title: "!050_!X-Files Vol 3"
-    summary: "Volume 3 – Colonization"
+    summary: "Volume 3 - Colonization"
 
   "X Files - Super Soldiers":
     builder_level: episode
@@ -220,7 +220,7 @@ collections:
             - "Providence"
             - "The Truth"
     sort_title: "!050_!X-Files Vol 4"
-    summary: "Volume 4 – Super Soldiers"
+    summary: "Volume 4 - Super Soldiers"
 
   "X Files - Movies":
     builder_level: episode

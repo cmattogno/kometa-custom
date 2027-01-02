@@ -1,7 +1,7 @@
 collections:
   Ryan Reynolds:
     builder_level: show
-    plex_search:
+    library_search:
       all:
         title: "Two Guys, a Girl and a Pizza Place"
     sort_title: "!140_Ryan Reynolds"

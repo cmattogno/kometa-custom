@@ -8,7 +8,7 @@ collections:
   "The Lone Gunmen":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The Lone Gunmen"

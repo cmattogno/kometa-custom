@@ -10,7 +10,7 @@ collections:
     collection_order: release
     sort_title: "!050_!X-Files w Millennium"
     sync_mode: sync
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "Millennium"
