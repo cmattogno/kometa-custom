@@ -9,7 +9,7 @@ collections:
   "X Files OG Mytharc":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
@@ -117,7 +117,7 @@ collections:
   "X Files - Abduction":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
@@ -144,7 +144,7 @@ collections:
   "X Files  - Black Oil":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
@@ -172,7 +172,7 @@ collections:
   "X Files - Colonization":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
@@ -200,7 +200,7 @@ collections:
   "X Files - Super Soldiers":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
@@ -225,7 +225,7 @@ collections:
   "X Files - Movies":
     builder_level: episode
     collection_order: release
-    plex_search:
+    library_search:
       type: episode
       all:
         title: "The X Files"
